@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IES El Caminas</title>
+    <meta property="og:title" content=“La tarta de queso”>
+    <link rel="icon" href="IMAGES/caminas.jpg" type="image/png">
+    <meta property="og:description" content="Instituto IES El Caminas">
+    <meta property="og:image" content="URL_de_la_imagen_de_previsualización">
+    <meta property="og:url" content="URL_de_la_página">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="IES El Caminas">
+
+    <link rel="stylesheet" href="CSS/index.css">
+</head>
+
+<body>
+    <header class="Hero-Section">
+        <h1>IES El Caminas</h1>
+        <nav class="Indices">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="estudios.html">Estudios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="Main-Section">
+        <button id="btn-destacar" class="boton-accion">
+            Destacar Noticias Importantes
+        </button>
+
+        <section id="contenedor-noticias">
+
+        </section>
+
+        <script type="module" src="JAVASCRIPT/app.js"></script>
+
+
+        <article class="Main-article-1">
+                <header>
+                    <h3>MATRÍCULA PRUEBAS LIBRES</h3>
+                </header>
+                <footer>
+                    <p>Plazo: desde el 19 de febrero hasta el 9 de marzo de 2026.</p>
+                    <p>Inscripción: formulario web instituto (enlace)</p>
+                    <p>En este formulario deberás subir los documentos que establece la normativa.</p>
+                </footer>
+                <img id="img-matriculas" src="IMAGES/matriculas.jpg" type="image/jpg">
+            </article>
+
+            <article class="Main-article-2">
+                <header>
+                    <h3>PRUEBAS HOMOLOGADAS DE IDIOMAS</h3>
+                </header>
+                <footer>
+                    <p>La Conselleria de Educación, Cultura y Universidades ha publicado la Resolución de 17 de diciembre de 2025 
+                        por la que se convocan las pruebas homologadas del nivel A2 del Marco Común Europeo de Referencia para las 
+                        Lenguas (MCER) para el curso 2025/2026.
+                    </p>
+                </footer>
+                <img id="img-ingles" src="IMAGES/ingles.jpg" type="image/jpg">
+            </article>
+    </main>
+
+    <footer class="Footer-section">
+        <video controls autoplay muted loop width="640" height="360" poster="IMAGES/caminas.jpg" preload="auto">
+            <source src="VIDEO/conoceElCentro.mp4" type="video/mp4">
+            Tu navegador no soporta la etiqueta de vídeo.
+        </video>
+    </footer>
+</body>
+
+</html>
